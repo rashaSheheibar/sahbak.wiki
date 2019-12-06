@@ -9,12 +9,16 @@ This page was intended to record all the missions I have done during the project
 |2|  12/09/2019 |  Fill the first project form -  טופס התנעה |empty|
 |3|  13/09/2019 |  Learn how to develop an app on React-Native |empty|
 |4|  20/09/2019 |  First hello world screen with react-native  |empty|
-|5|  26/09/2019 | Start to build our first Application protoype . |empty|
-|5|  26/09/2019 | Build header section and logo with the menu button . |empty|
-|5|  03/10/2019 | build home page with scroll option to the other sections . |empty|
-|6|  11/10/2019 | Develope User Register page with iteration with the api rest protocol. |empty|
-|7|  08/12/2019 | Fill the First project form -  טופס העעה |empty|
-|7|  08/12/2019 | Fill the First project form -  טופס העעה |empty|
-|7|  08/12/2019 | Fill the First project form -  טופס העעה |empty|
+|5|  26/09/2019 | Start to build our first Application prototype. |empty|
+|6|  26/09/2019 | Build header section and logo with the menu button. |empty|
+|7|  03/10/2019 | build a home page with a scroll option to the other sections. |empty|
+|8|  11/10/2019 | Develope User Register page with iteration with the api rest protocol. |empty|
+|9|  17/10/2019 | Create Github account and learn how to use it .|empty|
+|10|  22/10/2019 | Create new Repository for my project then upload project files .|empty|
+|11|  28/10/2019 | Edit repository "readme" file with a full explanation about sahbak project .|empty|
+|12|  03/11/2019 | Skype Conversation with sahbak administrator about project database and protocol architecture.|empty|
+|13|  10/11/2019 | Chat Skype with an academic advisor to see the progress of the project|empty|
+|14|  25/11/2019 | Continue with the app development and fix bugs .|empty|
+|15|  08/12/2019 | Fill the First project form -  טופס העעה |empty|
 
 

@@ -12,7 +12,7 @@ This page was intended to record all the missions I have done during the project
 |5|  26/09/2019 | Start to build our first Application prototype. |empty|
 |6|  26/09/2019 | Build header section and logo with the menu button. |empty|
 |7|  03/10/2019 | build a home page with a scroll option to the other sections. |empty|
-|8|  11/10/2019 | Develope User Register page with iteration with the api rest protocol. |empty|
+|8|  11/10/2019 | Develope User Register page with iteration with the API rest protocol. |empty|
 |9|  17/10/2019 | Create Github account and learn how to use it .|empty|
 |10|  22/10/2019 | Create new Repository for my project then upload project files .|empty|
 |11|  28/10/2019 | Edit repository "readme" file with a full explanation about sahbak project .|empty|
@@ -23,7 +23,7 @@ This page was intended to record all the missions I have done during the project
 |16|  15/12/2019 | Start writing the alpha report and testing software -  דוח אלפא |empty|
 |17|  20/12/2019 | development page "Courses" With iteration using the REST API protocol |empty|
 |18|  25/12/2019 | development page "AppNavigator "And with this page, you can move from one page to another |empty|
-|19|  30/12/2019 | development page "Favorits" With iteration using the REST API protocol|empty|
+|19|  30/12/2019 | development page "Favorites" With iteration using the REST API protocol|empty|
 |20|  31/12/2019 |updating page"AppNavigator" With iteration using the REST API protocol|empty|
 |21|  08/01/2020 |updating page"AppNavigator" With iteration using the REST API protocol|empty|
 |22|  15/01/2020 | Continue writing an alpha report and testing software-דוח אלפא|empty|

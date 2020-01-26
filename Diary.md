@@ -23,7 +23,7 @@ This page was intended to record all the missions I have done during the project
 |16|  15/12/2019 | Start writing the alpha report and testing software -  דוח אלפא |empty|
 |17|  20/12/2019 | development page "Courses" With iteration using the REST API protocol |empty|
 |18|  25/12/2019 | development page "AppNavigator "And with this page, you can move from one page to another |empty|
-|19|  30/12/2019 | c|empty|
+|19|  30/12/2019 | development page "Favorits" With iteration using the REST API protocol|empty|
 |20|  31/12/2019 |updating page"AppNavigator" With iteration using the REST API protocol|empty|
 |21|  08/01/2020 |updating page"AppNavigator" With iteration using the REST API protocol|empty|
 |22|  15/01/2020 | Continue writing an alpha report and testing software-דוח אלפא|empty|

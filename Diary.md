@@ -29,3 +29,4 @@ This page was intended to record all the missions I have done during the project
 |22|  15/01/2020 | Continue writing an alpha report and testing software-דוח אלפא|empty|
 |23|  20/01/2020 | development page "AboutUs" With iteration using the REST API protocol |empty|
 |24|  24/01/2020 | do Alpha report video|empty|
+|25|  31/01/2020 |  development page "SearchJobLocation" With iteration using the REST API protocol |empty|

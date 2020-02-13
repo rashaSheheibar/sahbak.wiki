@@ -30,3 +30,5 @@ This page was intended to record all the missions I have done during the project
 |23|  20/01/2020 | development page "AboutUs" With iteration using the REST API protocol |empty|
 |24|  24/01/2020 | do Alpha report video|empty|
 |25|  31/01/2020 |  development page "SearchJobLocation" With iteration using the REST API protocol |empty|
+|26|  5/02/2020 |  development page "ForgetPass" With iteration using the REST API protocol |empty|
+|27|  10/02/2020 |  development page "ProfilePart" |empty|

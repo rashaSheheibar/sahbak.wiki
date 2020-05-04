@@ -32,3 +32,17 @@ This page was intended to record all the missions I have done during the project
 |25|  31/01/2020 |  development page "SearchJobLocation" With iteration using the REST API protocol |empty|
 |26|  5/02/2020 |  development page "ForgetPass" With iteration using the REST API protocol |empty|
 |27|  10/02/2020 |  development page "ProfilePart" |empty|
+|28|  2/03/2020 |  development LogIn with "Facebook" |empty|
+|29|  6/03/2020 |  development LogIn with "Google" |empty|
+|30|  8/03/2020 |  development LogIn with "Google" |empty|
+|31|  12/03/2020 |  development LogIn with "Google" |empty|
+|32|  15/03/2020 |  Build a login page that works properly All buttons work properly and also icons  |empty|
+|33|  19/03/2020 | Build a Favorites page that works properly All buttons work properly and also icons all these with rest API |empty|
+|34|  22/03/2020 |  Build a Courses page that works properly All buttons work properly and also icons all these with rest API |empty|
+|35|  26/03/2020 |  Develop a menu that appears in all pages of the app |empty|
+|35|  30/03/2020 | check a logUp page that works properly All buttons work properly and also icons all these with rest API |empty|
+|35|  2/04/2020 | check a profile page that works properly All buttons work properly and also icons all these with database |empty|
+|35|  06/04/2020 | check a search by category page that works properly All buttons work properly and also icons all these with database |empty|
+|35|  10/04/2020 | check a search by area page that works properly All buttons work properly and also icons all these with database|empty|
+|36|  10/04/2020 | check a search by age page that works properly All buttons work properly and also icons all these with database|empty|
+

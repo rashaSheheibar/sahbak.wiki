@@ -38,11 +38,11 @@ This page was intended to record all the missions I have done during the project
 |31|  12/03/2020 |  development LogIn with "Google" |empty|
 |32|  15/03/2020 |  Build a login page that works properly All buttons work properly and also icons  |empty|
 |33|  19/03/2020 | Build a Favorites page that works properly All buttons work properly and also icons all these with rest API |empty|
-|34|  22/03/2020 |  Build a Courses page that works properly All buttons work properly and also icons all these with rest API |empty|
-|35|  26/03/2020 |  Develop a menu that appears in all pages of the app |empty|
-|35|  30/03/2020 | check a logUp page that works properly All buttons work properly and also icons all these with rest API |empty|
-|35|  2/04/2020 | check a profile page that works properly All buttons work properly and also icons all these with database |empty|
-|35|  06/04/2020 | check a search by category page that works properly All buttons work properly and also icons all these with database |empty|
-|35|  10/04/2020 | check a search by area page that works properly All buttons work properly and also icons all these with database|empty|
-|36|  10/04/2020 | check a search by age page that works properly All buttons work properly and also icons all these with database|empty|
+|34|  23/03/2020 |  Build a Courses page that works properly All buttons work properly and also icons all these with rest API |empty|
+|35|  30/03/2020 |  Develop a menu that appears in all pages of the app |empty|
+|35| 06/04/2020 | check a logUp page that works properly All buttons work properly and also icons all these with rest API |empty|
+|35|  13/04/2020 | check a profile page that works properly All buttons work properly and also icons all these with database |empty|
+|35|  20/04/2020 | check a search by category page that works properly All buttons work properly and also icons all these with database |empty|
+|35|  27/04/2020 | check a search by area page that works properly All buttons work properly and also icons all these with database|empty|
+|36|  04/05/2020 | check a search by age page that works properly All buttons work properly and also icons all these with database|empty|
 

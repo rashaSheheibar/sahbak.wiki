@@ -45,4 +45,19 @@ This page was intended to record all the missions I have done during the project
 |35|  20/04/2020 | check a search by category page that works properly All buttons work properly and also icons all these with database |empty|
 |35|  27/04/2020 | check a search by area page that works properly All buttons work properly and also icons all these with database|empty|
 |36|  04/05/2020 | check a search by age page that works properly All buttons work properly and also icons all these with database|empty|
+|36|  04/05/2020 | check a search by age page that works properly All buttons work properly and also icons all these with database|empty|
+|37|  07/05/2020 | write report beta|empty|
+|38|  11/05/2020 |Build a chat page (only design)|empty|
+|39|  13/05/2020 |App screen testing|empty|
+|40|  15/05/2020 |Meeting with the customer (Shabak) to make sure that the app is in line with his expectations and in-person testing|empty|
+|41|  18/05/2020 |Continue developing "AboutUs" page|empty|
+|42|  21/05/2020 |check "AboutUs" page that works properly All buttons work properly and also icons |empty|
+|43|  25/05/2020 |Build a chat page|empty|
+|44|  27/05/2020 |Build a chat page|empty|
+|45|  28/05/2020 |Build a chat page|empty|
+|46|  1/05/2020 |Build a chat page|empty|
+|47|  25/05/2020 |Build a chat page|empty|
+|48|  25/05/2020 |Build a chat page|empty|
+|49|  25/05/2020 |Build a chat page|empty|
+
 

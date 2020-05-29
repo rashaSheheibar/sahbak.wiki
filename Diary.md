@@ -54,8 +54,7 @@ This page was intended to record all the missions I have done during the project
 |42|  21/05/2020 |check "AboutUs" page that works properly All buttons work properly and also icons |empty|
 |43|  25/05/2020 |Build a chat page|empty|
 |44|  27/05/2020 |Build a chat page that works properly|empty|
-|45|  28/05/2020 |Meeting with the client (Sahbak) and checking that the app matches their needs
-Updating customer needs (Sahbak) in the app|empty|
+|45|  28/05/2020 |Meeting with the client (Sahbak) and checking that the app matches their needs Updating customer needs (Sahbak) in the app|empty|
 |46|  1/06/2020 |Meeting with a client (Sahbak) and changing the app of her choice|empty|
 |47|  8/06/2020 |Developing and designing an application at the request of a representative of Shabak|empty|
 |48|  15/06/2020 |Testing every screen in the app, check that works properly|empty|
